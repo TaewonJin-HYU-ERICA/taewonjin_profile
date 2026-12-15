@@ -4,6 +4,25 @@
 
 ‡ Co-first authors · \* Corresponding author
 
+## Research in progress
+
+1. **In progress** · Propagation-Loss Analysis of O-Band PECVD SiN-on-Glass Waveguides for CPO-Compatible Panel-Level Optical Interconnects<br>
+   AOM · Advanced Optical Materials · Minor revision · First author<br>
+   **Taewon Jin**, Seokyoung Shin, Kyungjin Jo, Woojae Kim, Seungwoo Park, Younghyun Kim\*
+
+2. **In preparation** · Modeling roughness-induced scattering loss in thin silicon nitride waveguides<br>
+   Manuscript · First author<br>
+   **Taewon Jin**, Younghyun Kim
+
+3. **In progress** · Testing hydrogen passivation to reduce propagation loss in SiN-on-glass waveguides<br>
+   Experiment
+
+4. **In progress** · Measuring the effect of self-heating on resonance in silicon microring modulators<br>
+   Experiment
+
+5. **In preparation** · Geometry-dependent stitching loss in SiN-on-glass waveguides<br>
+   Manuscript · Journal extension of the [OFC 2027 poster](https://taewonjin-hyu-erica.github.io/taewonjin_profile/#ofc27)
+
 ## Journal articles
 
 1. [Design and fabrication of a silicon nitride double-ring Vernier filter for narrow-linewidth external-cavity laser in co-packaged optics](https://doi.org/10.1364/OE.613418)<br>

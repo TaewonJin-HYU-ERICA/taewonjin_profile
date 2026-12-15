@@ -37,7 +37,7 @@ const search = $('#query');
 const summary = $('#summary');
 const sections = [...document.querySelectorAll('.results')];
 const records = [...document.querySelectorAll('.record')].map(el => ({
-  el, text: (el.innerText + ' ' + [...el.querySelectorAll('a')].map(a => a.href).join(' ')).toLowerCase()
+  el, text: [el.closest('section').querySelector('h2').textContent, el.innerText, ...[...el.querySelectorAll('a')].map(a => a.href)].join(' ').toLowerCase()
 }));
 function filter() {
   const words = search.value.trim().toLowerCase().split(/\s+/).filter(Boolean);
