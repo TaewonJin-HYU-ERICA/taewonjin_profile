@@ -8,6 +8,7 @@ I’m a Ph.D. student in the [AI Semiconductor Driving Laboratory](https://yh242
 
 - **OFC 2027** · My first-author [poster on crossing angles and stitching loss](publications.md#conference-presentations) was accepted for the joint poster session in Los Angeles on March 10, 2027. [Conference website](https://www.ofcconference.org/en-us/home/)
 - **Optics Express** · I co-authored a [paper on a silicon nitride double-ring Vernier filter](https://doi.org/10.1364/OE.613418) for narrow-linewidth lasers in co-packaged optics.
+- **PC 2026** · SeongHyeok Bae and I shared first authorship of a [paper on IGZO-enabled SiN-on-glass photonics](https://drive.google.com/file/d/1e1_VQ_iGyjHh3JSo_7jWgErq26VA6RBJ/view?usp=drive_link#page=31). He presented it in Yeosu and received the [Best Paper Award (Oral)](https://yh2424.github.io/2026-12-01-PC2026-award/).
 - **OECC 2026** · SeongHyeok Bae and I shared first authorship of a [paper on a non-volatile micro-ring optical switch](https://doi.org/10.1109/OECC68564.2026.11799678). I also presented our [work on waveguide interfaces for wafer-scale routing](https://doi.org/10.1109/OECC68564.2026.11799321).
 
 ## Research themes

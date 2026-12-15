@@ -77,12 +77,16 @@ main>section,nav.sections{margin-top:26px}
 .venue time{color:var(--gray);font-size:12px}
 .tag,.accepted{font-size:10.5px;padding:2px 6px;margin-top:2px}
 .accepted{color:#0a684a;background:#e3f6ec}
+.tag.feature{background:#fff4e0;color:#80500e}
 h3{font-size:14.5px;letter-spacing:-.1px;font-weight:650;text-wrap:pretty}
 .citation{padding-left:6px}
 .meta,.authors{color:var(--gray);font-size:13px;margin-top:3px}
 .authors{color:#3f4b59}
 .authors strong{color:#253441;text-decoration:underline;text-underline-offset:2px}
 .refs{gap:15px;margin-top:5px;font-size:12px;font-weight:600}
+.refs:empty{display:none}
+.refs{row-gap:5px}
+.honors .refs a{color:var(--blue)}
 .honors li{grid-template-columns:82px 1fr;padding:11px 7px}
 .honors time{text-align:center;color:var(--gray)}
 .honors a svg{color:var(--blue)}
@@ -134,7 +138,7 @@ body:has(dialog[open]){overflow:hidden}
   main{padding:0 15px}.gallery{gap:9px}.card{aspect-ratio:.94}.caption b{font-size:12px}.caption span{font-size:11px}
   .identity{gap:14px}.portrait{width:83px;height:83px}.education li div{display:grid}
   .education li div time{font-size:11px}.education li{margin-top:12px}
-  .sections a span{display:none}.profiles{gap:9px 13px}.profiles a svg{width:11px}
+  .sections a span{display:none}.sections{justify-content:flex-start;gap:9px 14px}.profiles{gap:9px 13px}.profiles a svg{width:11px}
 }
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
 @media print{
