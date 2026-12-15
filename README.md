@@ -1,8 +1,8 @@
 # Taewon Jin · 진태원
 
-[Website & CV](https://taewonjin-hyu-erica.github.io/taewonjin_profile/) · [Google Scholar](https://scholar.google.com/citations?user=YzMAC8kAAAAJ&hl=en) · [ResearchGate](https://www.researchgate.net/profile/Taewon-Jin-2) · [LinkedIn](https://www.linkedin.com/in/%EC%A7%84%ED%83%9C%EC%9B%90-76851a305/) · [GitHub](https://github.com/TaewonJin-HYU-ERICA)
+[Website & CV](https://taewonjin-hyu-erica.github.io/taewonjin_profile/) · [Google Scholar](https://scholar.google.com/citations?user=YzMAC8kAAAAJ&hl=en) · [ResearchGate](https://www.researchgate.net/profile/Taewon-Jin-2) · [LinkedIn](https://www.linkedin.com/in/%EC%A7%84%ED%83%9C%EC%9B%90-76851a305/)
 
-I’m a Ph.D. student in the [AI Semiconductor Driving Laboratory](https://yh2424.github.io/) at Hanyang University ERICA, advised by Prof. Younghyun Kim. I design and test silicon nitride waveguides on glass for optical links between chips. My current work focuses on reducing the light lost where adjacent lithography fields meet. I also study ferroelectric devices for memory and micro-LED displays.
+I’m a Ph.D. student in the [AI Semiconductor Driving Laboratory](https://semiconver.hanyang.ac.kr/front/department/research/major1) at Hanyang University ERICA, advised by Prof. Younghyun Kim. I design and test silicon nitride waveguides on glass for optical links between chips. My current work focuses on reducing the light lost where adjacent lithography fields meet. I also study ferroelectric devices for memory and micro-LED displays.
 
 ## Recent work
 
@@ -29,10 +29,10 @@ I’m a Ph.D. student in the [AI Semiconductor Driving Laboratory](https://yh242
 
 ## Projects
 
-- [Massively parallel free-space optical processors for neural networks](https://taewonjin-hyu-erica.github.io/taewonjin_profile/#optical-processor) · NRF · ETRI · 2026
-- [Opto-chiplet interposers for 2.5D co-packaged optics](https://taewonjin-hyu-erica.github.io/taewonjin_profile/#opto-chiplet) · NRF · ETRI · 2026
+- [Massively parallel free-space optical processors for neural networks](https://taewonjin-hyu-erica.github.io/taewonjin_profile/#optical-processor) · NRF · ETRI · 2026 · Hanyang liaison
+- [Opto-chiplet interposers for 2.5D co-packaged optics](https://taewonjin-hyu-erica.github.io/taewonjin_profile/#opto-chiplet) · NRF · ETRI · 2025–2026 · Lab project contact
 - [Low-loss optical interconnects for semiconductor packaging](https://taewonjin-hyu-erica.github.io/taewonjin_profile/#samsung-interconnects) · Samsung DS · 2025–2026
-- [Resonator-based silicon photonic modulators for Tbps optical I/O](https://taewonjin-hyu-erica.github.io/taewonjin_profile/#optical-io) · NRF · 2025–2026
+- [Resonator-based silicon photonic modulators for Tbps optical I/O](https://taewonjin-hyu-erica.github.io/taewonjin_profile/#optical-io) · NRF · 2024–2026
 - [AI-based optical sensing for 6G networks](https://taewonjin-hyu-erica.github.io/taewonjin_profile/#optical-sensing) · Opticore · 2025
 - [Thermal analysis of microelectronic and optoelectronic devices for displays](https://taewonjin-hyu-erica.github.io/taewonjin_profile/#display-thermal) · KBSI · 2023–2024 · Project contact
 

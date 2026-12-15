@@ -1,6 +1,6 @@
 # Publications and patents
 
-[Website & CV](https://taewonjin-hyu-erica.github.io/taewonjin_profile/) · [Google Scholar](https://scholar.google.com/citations?user=YzMAC8kAAAAJ&hl=en) · [ResearchGate](https://www.researchgate.net/profile/Taewon-Jin-2) · [LinkedIn](https://www.linkedin.com/in/%EC%A7%84%ED%83%9C%EC%9B%90-76851a305/) · [GitHub](https://github.com/TaewonJin-HYU-ERICA)
+[Website & CV](https://taewonjin-hyu-erica.github.io/taewonjin_profile/) · [Google Scholar](https://scholar.google.com/citations?user=YzMAC8kAAAAJ&hl=en) · [ResearchGate](https://www.researchgate.net/profile/Taewon-Jin-2) · [LinkedIn](https://www.linkedin.com/in/%EC%A7%84%ED%83%9C%EC%9B%90-76851a305/)
 
 ‡ Co-first authors · \* Corresponding author
 
@@ -54,7 +54,7 @@
 
 7. [First demonstration of 2T0C-FeDRAM: a-ITZO FET and double gate a-ITZO/a-IGZO FeFET with a record-long multibit retention time of >4-bit and >2000 s](https://doi.org/10.1039/D4NR02393E)<br>
    Tae Hyeon Noh‡, Simin Chen‡, Hyo-Bae Kim, **Taewon Jin**, Seoung Min Park, Seong Ui An, Xinkai Sun, Jaekyun Kim, Jae-Hoon Han, Ji-Hoon Ahn\*, Dae-Hwan Ahn\*, Younghyun Kim\*<br>
-   *Nanoscale 16(35), 16467–16476 (2024)* · [Hot Article](https://yh2424.github.io/2024-08-19-Publication/)
+   *Nanoscale 16(35), 16467–16476 (2024)* · Hot Article
 
 8. [High Performance Indium-Tin-Zinc-Oxide Thin-Film Transistor with Hexamethyldisilazane Passivation](https://doi.org/10.1021/acsaelm.4c00100)<br>
    Xinkai Sun‡, Jae-Hoon Han‡, Zhenyuan Xiao, Simin Chen, **Taewon Jin**, Taehyeon Noh, Seoungmin Park, Jaekyun Kim, Jidong Jin\*, Younghyun Kim\*<br>
@@ -80,7 +80,7 @@
 
 2. Thermal Test Vehicle for Co-Packaged Optics: PDMS Microfluidic Cooling Integrated with Glass-Based SiN Microring Resonators<br>
    Woojae Kim, Yangeun Heo, SeungSu Kim, **Taewon Jin**, Seokhyeon Yoon, Taeyong Kim, Duhyeon Yang, Hyunjun Kim, Daewon Lee, SangHoon Shin, Younghyun Kim<br>
-   *24th International Symposium on Microelectronics Packaging · Poster P1-19 · Busan, Korea · November 5, 2026* · [Lab report](https://yh2424.github.io/2026-11-06-ISMP/) · [Program](https://github.com/user-attachments/assets/559b8d50-2231-4add-8312-483753aea57f)
+   *24th International Symposium on Microelectronics Packaging · Poster P1-19 · Busan, Korea · November 5, 2026* · [Official program · p. 49](https://www.ismp.or.kr/html/user/core/view/reaction/main/283/inc/data/ISMP_2026_Program_Book_v7.pdf#page=49)
 
 3. Ultra-Low Stitching Loss Waveguide Interfaces for Wafer-Scale Photonic Routing Using Angled and Inverse Tapers<br>
    **Taewon Jin**, Seokhyeon Yoon, Younghyun Kim\*<br>
@@ -100,30 +100,30 @@
 
 7. A Scalable Silicon Nitride Photonic Platform on Glass for High-Density Optical RDL Integration in Panel-Level Packaging<br>
    **Taewon Jin**, Seokhyeon Yoon, Kyungjin Jo, Heeyun Jung, Seokyoung Shin, Jonggeon Lee, Seungwoo Park, Soo-Yong Jung, Myunghwan Kim, Jong Jin Lee, Byungou Lee, Minchul Jang, Younghyun Kim<br>
-   *SPIE Photonics West · Optical Interconnects and Packaging · Oral · San Francisco, USA · January 20, 2026* · **First author** · [Lab report](https://yh2424.github.io/2026-01-29-SPIE/) · PC1390302
+   *SPIE Photonics West · Optical Interconnects and Packaging · Oral · San Francisco, USA · January 20, 2026* · **First author** · [Hanyang report · p. 58](https://book.hyu.ac/ace-report-2026) · PC1390302
 
 <details>
 <summary>Domestic conferences (5)</summary>
 
 1. Separating Loss Contributions in Low-Temperature SiN-on-Glass Waveguides for CPO Applications<br>
    **Taewon Jin**, Kyungjin Jo, Woojae Kim, Younghyun Kim\*<br>
-   *Photonics Conference 2026 · Oral W2B-II.01 · Yeosu, Korea · November 25, 2026* · **First author** · [Lab report](https://yh2424.github.io/2026-12-01-PC2026/) · [Program](https://www.osk.or.kr/conference/event/content/content.php?_mid=2948,2953&cfrid=149) · [Proceedings · p. 25](https://drive.google.com/file/d/1e1_VQ_iGyjHh3JSo_7jWgErq26VA6RBJ/view?usp=drive_link#page=25)
+   *Photonics Conference 2026 · Oral W2B-II.01 · Yeosu, Korea · November 25, 2026* · **First author** · [Program](https://www.osk.or.kr/conference/event/content/content.php?_mid=2948,2953&cfrid=149) · [Proceedings · p. 25](https://drive.google.com/file/d/1e1_VQ_iGyjHh3JSo_7jWgErq26VA6RBJ/view?usp=drive_link#page=25)
 
 2. IGZO-Enabled SiN-on-Glass Photonics toward Reconfigurable CPO Interposers<br>
    SeongHyeok Bae‡, **Taewon Jin**‡, Simin Chen, Younghyun Kim\*<br>
-   *Photonics Conference 2026 · Oral W2B-II.04 · Yeosu, Korea · November 25, 2026 · Presented by SeongHyeok Bae* · **Co-first author** · [Lab report](https://yh2424.github.io/2026-12-01-PC2026/) · [Program](https://www.osk.or.kr/conference/event/content/content.php?_mid=2948,2953&cfrid=149) · [Proceedings · p. 31](https://drive.google.com/file/d/1e1_VQ_iGyjHh3JSo_7jWgErq26VA6RBJ/view?usp=drive_link#page=31)
+   *Photonics Conference 2026 · Oral W2B-II.04 · Yeosu, Korea · November 25, 2026 · Presented by SeongHyeok Bae* · **Co-first author** · [Program](https://www.osk.or.kr/conference/event/content/content.php?_mid=2948,2953&cfrid=149) · [Proceedings · p. 31](https://drive.google.com/file/d/1e1_VQ_iGyjHh3JSo_7jWgErq26VA6RBJ/view?usp=drive_link#page=31)
 
 3. Efficiency Improvement of a Forward-Biased PIN Mach–Zehnder Modulator Using an RLC Equalizer<br>
    Jaewon Kim, Jonggeon Lee, **Taewon Jin**, Younghyun Kim\*<br>
-   *Photonics Conference 2026 · Poster P2-05 · Yeosu, Korea · November 26, 2026* · [Lab report](https://yh2424.github.io/2026-12-01-PC2026/) · [Program](https://www.osk.or.kr/conference/event/content/content.php?_mid=2948,2954&cfrid=149) · [Proceedings · p. 275](https://drive.google.com/file/d/1e1_VQ_iGyjHh3JSo_7jWgErq26VA6RBJ/view?usp=drive_link#page=275)
+   *Photonics Conference 2026 · Poster P2-05 · Yeosu, Korea · November 26, 2026* · [Program](https://www.osk.or.kr/conference/event/content/content.php?_mid=2948,2954&cfrid=149) · [Proceedings · p. 275](https://drive.google.com/file/d/1e1_VQ_iGyjHh3JSo_7jWgErq26VA6RBJ/view?usp=drive_link#page=275)
 
 4. Design and Experimental Analysis of Coupling Characteristics in Silicon Microring Modulators<br>
    Beomseo Kim, Jonggeon Lee, Hoyeong Joo, **Taewon Jin**, Jaewon Kim, Younghyun Kim\*<br>
-   *Photonics Conference 2026 · Poster P2-06 · Yeosu, Korea · November 26, 2026* · [Lab report](https://yh2424.github.io/2026-12-01-PC2026/) · [Program](https://www.osk.or.kr/conference/event/content/content.php?_mid=2948,2954&cfrid=149) · [Proceedings · p. 277](https://drive.google.com/file/d/1e1_VQ_iGyjHh3JSo_7jWgErq26VA6RBJ/view?usp=drive_link#page=277)
+   *Photonics Conference 2026 · Poster P2-06 · Yeosu, Korea · November 26, 2026* · [Program](https://www.osk.or.kr/conference/event/content/content.php?_mid=2948,2954&cfrid=149) · [Proceedings · p. 277](https://drive.google.com/file/d/1e1_VQ_iGyjHh3JSo_7jWgErq26VA6RBJ/view?usp=drive_link#page=277)
 
 5. Resonance Wavelength Tracking Using Defect-Mediated Photocurrent and Resonant Enhancement in Silicon Microring Modulators<br>
    Hoyeong Joo, Beomseo Kim, Jonggeon Lee, **Taewon Jin**, Jaewon Kim, Younghyun Kim\*<br>
-   *Photonics Conference 2026 · Poster P2-07 · Yeosu, Korea · November 26, 2026 · Presented by Hoyeong Joo* · [Lab report](https://yh2424.github.io/2026-12-01-PC2026/) · [Program](https://www.osk.or.kr/conference/event/content/content.php?_mid=2948,2954&cfrid=149) · [Proceedings · p. 279](https://drive.google.com/file/d/1e1_VQ_iGyjHh3JSo_7jWgErq26VA6RBJ/view?usp=drive_link#page=279)
+   *Photonics Conference 2026 · Poster P2-07 · Yeosu, Korea · November 26, 2026 · Presented by Hoyeong Joo* · [Program](https://www.osk.or.kr/conference/event/content/content.php?_mid=2948,2954&cfrid=149) · [Proceedings · p. 279](https://drive.google.com/file/d/1e1_VQ_iGyjHh3JSo_7jWgErq26VA6RBJ/view?usp=drive_link#page=279)
 
 </details>
 
