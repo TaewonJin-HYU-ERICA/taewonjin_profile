@@ -6,9 +6,8 @@ I’m a Ph.D. student in the [AI Semiconductor Driving Laboratory](https://yh242
 
 ## Recent work
 
-- **OFC 2027** · My first-author [poster on crossing angles and stitching loss](publications.md#conference-presentations) was accepted for the joint poster session in Los Angeles on March 10, 2027. [Conference website](https://www.ofcconference.org/en-us/home/)
+- **OFC 2027** · My first-author [poster on crossing angles and stitching loss](publications.md#international-conferences) was accepted for the joint poster session in Los Angeles on March 10, 2027. [Conference website](https://www.ofcconference.org/en-us/home/)
 - **Optics Express** · I co-authored a [paper on a silicon nitride double-ring Vernier filter](https://doi.org/10.1364/OE.613418) for narrow-linewidth lasers in co-packaged optics.
-- **PC 2026** · SeongHyeok Bae and I shared first authorship of a [paper on IGZO-enabled SiN-on-glass photonics](https://drive.google.com/file/d/1e1_VQ_iGyjHh3JSo_7jWgErq26VA6RBJ/view?usp=drive_link#page=31). He presented it in Yeosu and received the [Best Paper Award (Oral)](https://yh2424.github.io/2026-12-01-PC2026-award/).
 - **OECC 2026** · SeongHyeok Bae and I shared first authorship of a [paper on a non-volatile micro-ring optical switch](https://doi.org/10.1109/OECC68564.2026.11799678). I also presented our [work on waveguide interfaces for wafer-scale routing](https://doi.org/10.1109/OECC68564.2026.11799321).
 
 ## Research themes
@@ -30,7 +29,11 @@ I’m a Ph.D. student in the [AI Semiconductor Driving Laboratory](https://yh242
 
 ## Projects
 
-This repository will host public-facing project summaries, figures, and example code. Raw data, unpublished manuscripts, confidential notes, reviewer responses, and copyright-sensitive materials are intentionally excluded.
+- [Massively parallel free-space optical processors for neural networks](https://taewonjin-hyu-erica.github.io/taewonjin_profile/#optical-processor) · NRF · ETRI · 2026
+- [Opto-chiplet interposers for 2.5D co-packaged optics](https://taewonjin-hyu-erica.github.io/taewonjin_profile/#opto-chiplet) · NRF · ETRI · 2026
+- [Low-loss optical interconnects for semiconductor packaging](https://taewonjin-hyu-erica.github.io/taewonjin_profile/#samsung-interconnects) · Samsung DS · 2025–2026
+- [Resonator-based silicon photonic modulators for Tbps optical I/O](https://taewonjin-hyu-erica.github.io/taewonjin_profile/#optical-io) · NRF · 2025–2026
+- [AI-based optical sensing for 6G networks](https://taewonjin-hyu-erica.github.io/taewonjin_profile/#optical-sensing) · Opticore · 2025
+- [Thermal analysis of microelectronic and optoelectronic devices for displays](https://taewonjin-hyu-erica.github.io/taewonjin_profile/#display-thermal) · KBSI · 2023–2024 · Project contact
 
-- [Project A](projects/project-a/)
-- [Project B](projects/project-b/)
+[Contributions and sources](https://taewonjin-hyu-erica.github.io/taewonjin_profile/#projects) · [Awards and scholarships](https://taewonjin-hyu-erica.github.io/taewonjin_profile/#awards)

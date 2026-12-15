@@ -69,6 +69,14 @@ main>section,nav.sections{margin-top:26px}
 #summary button{color:var(--blue);margin-left:12px;text-decoration:underline}
 .note{font-size:11.5px;color:var(--gray)}
 .results ol{counter-reset:paper}
+.domestic{margin-top:9px;border-bottom:1px solid var(--line)}
+.domestic summary{cursor:pointer;padding:10px 8px;color:var(--blue);font-size:13px;font-weight:600}
+.domestic summary span{color:var(--gray);font-weight:500;margin-left:3px}
+.domestic summary:hover,.domestic[open] summary{background:#f5f8fb}
+.domestic summary:focus-visible{outline:2px solid var(--blue)}
+.period{font-size:12px;color:var(--gray);white-space:nowrap}
+.contribution{margin:4px 0 0;font-size:13.5px}
+#projects .meta{word-break:keep-all;overflow-wrap:anywhere}
 .record{display:grid;counter-increment:paper;grid-template-columns:24px 115px minmax(0,1fr);gap:8px;padding:14px 0;border-bottom:1px solid #e4e9ee;line-height:1.44}
 .record:before{content:counter(paper);text-align:center;color:#778491;font-size:12px;padding-top:1px}
 .record:target{background:#f2f8fe;box-shadow:inset 3px 0 #2478c3}
@@ -149,6 +157,9 @@ body:has(dialog[open]){overflow:hidden}
 }
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
 @media print{
+  .domestic:not([open]){display:none}
+  #conferences .section-head[hidden]{display:flex!important}
+  .period,.contribution{font-size:8pt}
   @page{size:A4;margin:14mm}
   body{font:9pt/1.35 Arial,sans-serif}
   main{max-width:none;padding:0;margin:0}

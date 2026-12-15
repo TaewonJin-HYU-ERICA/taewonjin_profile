@@ -36,8 +36,13 @@ if (typeof dialog.showModal === 'function') {
 const search = $('#query');
 const summary = $('#summary');
 const sections = [...document.querySelectorAll('.results')];
+const archive = $('#domestic-conferences');
+let previousOpen;
 const records = [...document.querySelectorAll('.record')].map(el => ({
-  el, text: [el.closest('section').querySelector('h2').textContent, el.innerText, ...[...el.querySelectorAll('a')].map(a => a.href)].join(' ').toLowerCase()
+  el, text: [el.closest('details')?.querySelector('summary').textContent ||
+    el.closest('section').querySelector('h2').textContent,
+    ...Array.from(el.querySelectorAll('b,time,h3,.tag,.accepted,.meta,.authors,.contribution,.period,a'), node => node.textContent),
+    ...Array.from(el.querySelectorAll('a'), a => a.href)].join(' ').toLowerCase()
 }));
 function filter() {
   const words = search.value.trim().toLowerCase().split(/\s+/).filter(Boolean);
@@ -47,6 +52,19 @@ function filter() {
     if (!el.hidden) count++;
   }
   sections.forEach(section => { section.hidden = !section.querySelector('li:not([hidden])'); });
+  if (archive) {
+    const matches = archive.querySelectorAll('li:not([hidden])').length;
+    archive.hidden = !matches;
+    archive.querySelector('summary span').textContent = '(' + matches + ')';
+    if (words.length) {
+      previousOpen ??= archive.open;
+      archive.open = !!matches;
+    } else if (previousOpen !== undefined) {
+      archive.open = previousOpen;
+      previousOpen = undefined;
+    }
+    $('#conferences .section-head').hidden = !$('#conferences > ol .record:not([hidden])');
+  }
   summary.hidden = words.length === 0;
   summary.textContent = count ? count + (count === 1 ? ' matching entry' : ' matching entries') :
     'No matching research entries. Try an author, topic, year or DOI.';
@@ -61,9 +79,14 @@ function clearSearch() { search.value = ''; filter(); }
 $('.search').hidden = false;
 search.addEventListener('input', filter);
 document.querySelectorAll('a[href^="#"]').forEach(a => a.addEventListener('click', clearSearch));
-window.addEventListener('hashchange', () => {
-  if (location.hash && search.value) {
-    clearSearch();
-    document.getElementById(location.hash.slice(1))?.scrollIntoView();
-  }
-});
+function revealTarget() {
+  const target = document.getElementById(location.hash.slice(1));
+  if (!target) return;
+  const filtered = !!search.value;
+  if (filtered) clearSearch();
+  const details = target.closest('details');
+  if (details) details.open = true;
+  if (details || filtered) target.scrollIntoView();
+}
+window.addEventListener('hashchange', revealTarget);
+revealTarget();
