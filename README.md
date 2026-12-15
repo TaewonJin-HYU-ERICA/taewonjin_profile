@@ -1,10 +1,16 @@
-# Taewon Jin
+# Taewon Jin · 진태원
 
-Undergraduate researcher in the Department of Photonics and Nanoelectronics at Hanyang University ERICA, working on photonic and electronic devices for next-generation semiconductor systems.
+[Website & CV](https://taewonjin-hyu-erica.github.io/taewonjin_profile/) · [Google Scholar](https://scholar.google.com/citations?user=YzMAC8kAAAAJ&hl=en) · [ResearchGate](https://www.researchgate.net/profile/Taewon-Jin-2) · [LinkedIn](https://www.linkedin.com/in/%EC%A7%84%ED%83%9C%EC%9B%90-76851a305/) · [GitHub](https://github.com/TaewonJin-HYU-ERICA)
 
-My recent work centers on silicon photonics for co-packaged optics and panel-level optical interconnects, ferroelectric/oxide-semiconductor devices, micro-LED driving circuits, and emerging memory/display device concepts.
+I’m a Ph.D. student in the [AI Semiconductor Driving Laboratory](https://yh2424.github.io/) at Hanyang University ERICA, advised by Prof. Younghyun Kim. I design and test silicon nitride waveguides on glass for optical links between chips. My current work focuses on reducing the light lost where adjacent lithography fields meet. I also study ferroelectric devices for memory and micro-LED displays.
 
-## Research Themes
+## Recent work
+
+- **OFC 2027** · My first-author [poster on crossing angles and stitching loss](publications.md#conference-presentations) was accepted for the joint poster session in Los Angeles on March 10, 2027. [Conference website](https://www.ofcconference.org/en-us/home/)
+- **Optics Express** · I co-authored a [paper on a silicon nitride double-ring Vernier filter](https://doi.org/10.1364/OE.613418) for narrow-linewidth lasers in co-packaged optics.
+- **OECC 2026** · SeongHyeok Bae and I shared first authorship of a [paper on a non-volatile micro-ring optical switch](https://doi.org/10.1109/OECC68564.2026.11799678). I also presented our [work on waveguide interfaces for wafer-scale routing](https://doi.org/10.1109/OECC68564.2026.11799321).
+
+## Research themes
 
 - Silicon photonics on glass for optical redistribution layers and co-packaged optics
 - Silicon photonic modulators, grating couplers, and waveguide platforms
@@ -12,17 +18,14 @@ My recent work centers on silicon photonics for co-packaged optics and panel-lev
 - Oxide-semiconductor TFTs for displays, micro-LEDs, and memory devices
 - Panel-level packaging and scalable photonic/electronic integration
 
-## Selected Publications and Patents
+## Selected publications and patents
 
-- Seokhyeon Yoon, **Taewon Jin**, Heeyun Jung, and Younghyun Kim, "Stitching-loss-tolerant silicon nitride waveguides on glass for panel-level optical interconnects," *Optics Letters* 51(7), 1903-1906, 2026. DOI: [10.1364/OL.591247](https://doi.org/10.1364/OL.591247)
-- **Taewon Jin**, Seokhyeon Yoon, Kyungjin Jo, Heeyun Jung, Seokyoung Shin, Jonggeon Lee, Seungwoo Park, Byungou Lee, Wonmyoung Choi, Minchul Jang, Soo-Yong Jung, Myunghwan Kim, Jong Jin Lee, and Younghyun Kim, "Silicon nitride photonic platform on glass for scalable, high-density optical redistribution layers in panel-level packaging," *Optics Express* 33(24), 50422-50431, 2025. DOI: [10.1364/OE.576420](https://doi.org/10.1364/OE.576420)
-- Heeyun Jung, **Taewon Jin**, Seokhyeon Yoon, Kyungjin Jo, Seokyoung Shin, Seungwoo Park, and Younghyun Kim, "Demonstration of a SiN Grating Coupler with a Metal Reflector on a Glass Substrate," *IEEE Photonics Technology Letters*, 2025.
-- **Taewon Jin**, Kyungjin Jo, Seokhyeon Yoon, Heeyun Jung, Seokyoung Shin, Hyunji Jeong, Kangseok Kim, and Younghyun Kim, "Next-Generation Semiconductor Packaging: Status of Co-Packaged Optics based on Silicon Photonics," *Journal of the Microelectronics and Packaging Society* 31(4), 29-36, 2024. DOI: [10.6117/kmeps.2024.31.4.029](https://doi.org/10.6117/kmeps.2024.31.4.029)
-- Tae Hyeon Noh, Simin Chen, Hyo-Bae Kim, **Taewon Jin**, Seoung Min Park, Seong Ui An, Xinkai Sun, Jaekyun Kim, Jae-Hoon Han, Ji-Hoon Ahn, Dae-Hwan Ahn, and Younghyun Kim, "First demonstration of 2T0C-FeDRAM: a-ITZO FET and double gate a-ITZO/a-IGZO FeFET with a record-long multibit retention time of >4-bit and >2000 s," *Nanoscale* 16, 16467-16476, 2024.
-- **Taewon Jin**, Sanghyeon Kim, Jae-Hoon Han, Dae-Hwan Ahn, Seong Ui An, Tae Hyeon Noh, Xinkai Sun, Cheol Jun Kim, Juhyuk Park, and Younghyun Kim, "Demonstration of programmable light intensity of a micro-LED with a Hf-based ferroelectric ITZO TFT for Mura-free displays," *Nanoscale Advances* 5(5), 1316-1322, 2023. DOI: [10.1039/d2na00713d](https://doi.org/10.1039/d2na00713d)
-- Younghyun Kim, Seong Ui An, **Taewon Jin**, Tae Hyeon Noh, and Simin Chen, "Non-volatile memory device and its operating method," US Patent 12,250,823, 2025.
+- [Silicon nitride photonic platform on glass for scalable, high-density optical redistribution layers in panel-level packaging](https://doi.org/10.1364/OE.576420) · *Optics Express* (2025)
+- [Stitching-loss-tolerant silicon nitride waveguides on glass for panel-level optical interconnects](https://doi.org/10.1364/OL.591247) · *Optics Letters* (2026)
+- [Demonstration of programmable light intensity of a micro-LED with a Hf-based ferroelectric ITZO TFT for Mura-free displays](https://doi.org/10.1039/D2NA00713D) · *Nanoscale Advances* (2023), inside front cover
+- [Non-volatile memory device and its operating method](https://patents.google.com/patent/US12250823B2/en) · US 12,250,823 B2 (2025)
 
-For a fuller list, see [publications.md](publications.md) or my [Google Scholar profile](https://scholar.google.com/citations?hl=ko&user=YzMAC8kAAAAJ&view_op=list_works&sortby=pubdate).
+[Full publication and patent list](publications.md) · [Education and background](about.md) · [Research interests](research-interests.md)
 
 ## Projects
 
@@ -30,9 +33,3 @@ This repository will host public-facing project summaries, figures, and example 
 
 - [Project A](projects/project-a/)
 - [Project B](projects/project-b/)
-
-## Links
-
-- [Google Scholar](https://scholar.google.com/citations?hl=ko&user=YzMAC8kAAAAJ&view_op=list_works&sortby=pubdate)
-- [Publications](publications.md)
-- [Research interests](research-interests.md)

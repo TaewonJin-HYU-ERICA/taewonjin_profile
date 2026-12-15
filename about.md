@@ -1,10 +1,14 @@
-# About
+# Taewon Jin · 진태원
 
-## Taewon Jin
+[Website & CV](https://taewonjin-hyu-erica.github.io/taewonjin_profile/) · [Google Scholar](https://scholar.google.com/citations?user=YzMAC8kAAAAJ&hl=en) · [ResearchGate](https://www.researchgate.net/profile/Taewon-Jin-2) · [LinkedIn](https://www.linkedin.com/in/%EC%A7%84%ED%83%9C%EC%9B%90-76851a305/) · [GitHub](https://github.com/TaewonJin-HYU-ERICA)
 
-I am an undergraduate researcher in the Department of Photonics and Nanoelectronics at Hanyang University ERICA.
+I’m a Ph.D. student in the [AI Semiconductor Driving Laboratory](https://yh2424.github.io/) at Hanyang University ERICA, advised by Prof. Younghyun Kim. I design and test silicon nitride waveguides on glass for optical links between chips. My current work focuses on reducing the light lost where adjacent lithography fields meet. I also study ferroelectric devices for memory and micro-LED displays.
 
-My research interests include silicon photonics for optical interconnects, co-packaged optics, ferroelectric and oxide-semiconductor devices, micro-LED driving circuits, and emerging memory/display applications.
+## Education
+
+- **Ph.D.** in Photonics and Nanoelectronics, Hanyang University ERICA, South Korea (2025.03 – Present)
+- **M.S.** in Photonics and Nanoelectronics, Hanyang University ERICA, South Korea (2022.03 – 2024.02)
+- **B.S.** in Photonics and Nanoelectronics, Hanyang University ERICA, South Korea (2017.03 – 2022.02)
 
 ## Research Keywords
 
@@ -20,6 +24,4 @@ My research interests include silicon photonics for optical interconnects, co-pa
 - FeDRAM
 - Device patents
 
-## Contact
-
-- Google Scholar: <https://scholar.google.com/citations?hl=ko&user=YzMAC8kAAAAJ&view_op=list_works&sortby=pubdate>
+[Publications and patents](publications.md) · [Research interests](research-interests.md)
